@@ -9,42 +9,53 @@
 
 ### Featured Projects
 
-- **[STDGames](https://github.com/Equoo/STDGames)** 
-  *Co-founder | A Steam-like game launcher with network sharing capabilities - think cyber café meets modern gaming*  
-  Built with Tauri (Rust + JavaScript) for performance and cross-platform compatibility  
-  ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-  ![Tauri](https://img.shields.io/badge/-Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)
-  ![Stars](https://img.shields.io/github/stars/Equoo/STDGames?style=flat-square)
+- **[ft_transcendence](https://github.com/SaruM4N3/ft_transcendence)** — *Product Owner & game lead | 42 final project, team of 5* · [▶ play it](https://transcendence.blobfish.cloud)  
+  A 2D top-down wave-survival game, played in the browser and tied to a social website: one account, one profile, one friends list.  
+  I wrote most of the Unity game (combat, 4 classes, enemy AI, waves, boss, procedural biomes) and its online multiplayer (Relay, join codes, reconnection, Versus/Arena), plus the web ↔ game bridge and the Docker setup.  
+  ![Unity](https://img.shields.io/badge/-Unity_6-000000?style=flat-square&logo=unity&logoColor=white)
+  ![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+  ![SvelteKit](https://img.shields.io/badge/-SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
+  ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-- **[LogtimeWidget](https://github.com/SaruM4N3/LogtimeWidget)** 
-  *A sleek widget to track your monthly logtime at 42Lyon*  
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-  ![Stars](https://img.shields.io/github/stars/SaruM4N3/LogtimeWidget?style=flat-square)
-  
-- **[42_bspwm_dotfile](https://github.com/SaruM4N3/42_bspwm_dotfile)**   
-  *A different way to see the world in 42 cluster - because everyone hates GNOME! (A fakeroot environment dotfile installer)*  
-  ![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-  ![Stars](https://img.shields.io/github/stars/SaruM4N3/42_bspwm_dotfile?style=flat-square)
-
-- **[MonkeyLauncher](https://github.com/SaruM4N3/MonkeyLauncher)**   
-  *Launch your games on linux like a monkey*  
+- **[MonkeyLauncher](https://github.com/SaruM4N3/MonkeyLauncher)**  
+  *Launch your Windows games on Linux like a monkey*  
+  A Proton/umu-launcher front-end with a GTK3 GUI (C++17/gtkmm) and an fzf CLI: Proton detection across Steam libraries, cover art, saves kept out of the prefix, .deb and Arch packages built in Docker.  
+  ![C++](https://img.shields.io/badge/-C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white)
   ![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
   ![Stars](https://img.shields.io/github/stars/SaruM4N3/MonkeyLauncher?style=flat-square)
   ![Downloads](https://img.shields.io/github/downloads/SaruM4N3/MonkeyLauncher/total?style=flat-square)
-  
+
+- **[LogtimeWidget](https://github.com/SaruM4N3/LogtimeWidget)**  
+  *A sleek GNOME Shell widget to track your monthly logtime at 42 Lyon*  
+  Used by other students on campus: logs in through the 42 Intra (no API key), reconnects on its own, counts down to the next badge.  
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+  ![Stars](https://img.shields.io/github/stars/SaruM4N3/LogtimeWidget?style=flat-square)
+
+- **[STDGames](https://github.com/Equoo/STDGames)**  
+  *Co-founder | Linux game launcher: Steam, Epic and Switch games, each one in a bubblewrap sandbox*  
+  ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+  ![Tauri](https://img.shields.io/badge/-Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)
+  ![Stars](https://img.shields.io/github/stars/Equoo/STDGames?style=flat-square)
+
+- **[42_bspwm_dotfile](https://github.com/SaruM4N3/42_bspwm_dotfile)**  
+  *A different way to see the world in 42 cluster - because everyone hates GNOME! (A full desktop installed without root)*  
+  ![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+  ![Stars](https://img.shields.io/github/stars/SaruM4N3/42_bspwm_dotfile?style=flat-square)
+
 ## Tech Stack & Tools
 
 ```text
-Languages:     C/C++, Shell/Bash, JavaScript
-Environment:   Linux (bspwm), Arch (Hyprland)
+Languages:     C, C++17, C#, Lua, JavaScript, Bash
+Game dev:      Unity 6 (WebGL, Relay multiplayer), modding (BepInEx, UE4SS)
+Linux:         Proton / Wine / umu, GTK3 (gtkmm), GNOME Shell extensions, systemd
+Infra:         Docker Compose, nginx, GitHub Actions
+Environment:   Arch Linux (Hyprland), Neovim, micro, VS Code
 ```
 
 ## Current Focus
 
--  Building tools
--  Ricing my Linux environment
--  Learning stuff
+-  Looking for a 6-month internship (game tools, C++ / Linux)
+-  Building tools and ricing my Linux environment
 
 ## GitHub Stats
 
@@ -56,7 +67,7 @@ Environment:   Linux (bspwm), Arch (Hyprland)
 
 -  Open to collaboration on interesting projects
 -  Currently exploring new technologies and approaches
--  Fun fact: I feel anxious being a student that could be replace by ai before having my first job offer 
+-  Fun fact: I feel anxious being a student who could be replaced by AI before landing my first job offer 
 
 ---
 
