@@ -11,7 +11,7 @@
 
 - **[ft_transcendence](https://github.com/SaruM4N3/ft_transcendence)** — *Product Owner & game lead | 42 final project, team of 5* · [▶ play it](https://transcendence.blobfish.cloud)  
   A 2D top-down wave-survival game, played in the browser and tied to a social website: one account, one profile, one friends list.  
-  I wrote most of the Unity game (combat, 4 classes, enemy AI, waves, boss, procedural biomes) and its online multiplayer (Relay, join codes, reconnection, Versus/Arena), plus the web ↔ game bridge and the Docker setup.  
+  I wrote most of the Unity game (combat, 4 classes, enemy AI, waves, boss, procedural biomes) and its online multiplayer (Relay, join codes, reconnection, Versus/Arena).  
   ![Unity](https://img.shields.io/badge/-Unity_6-000000?style=flat-square&logo=unity&logoColor=white)
   ![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
   ![SvelteKit](https://img.shields.io/badge/-SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
