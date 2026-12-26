@@ -45,16 +45,16 @@
 ## Tech Stack & Tools
 
 ```text
-Languages:     C, C++17, C#, Lua, JavaScript, Bash
+Languages:     C, C++17, C#, TypeScript, JavaScript, Lua, Bash
 Game dev:      Unity 6 (WebGL, Relay multiplayer), modding (BepInEx, UE4SS)
 Linux:         Proton / Wine / umu, GTK3 (gtkmm), GNOME Shell extensions, systemd
-Infra:         Docker Compose, nginx, GitHub Actions
+Web & infra:   SvelteKit, PostgreSQL, Docker Compose, nginx, GitHub Actions
 Environment:   Arch Linux (Hyprland), Neovim, micro, VS Code
 ```
 
 ## Current Focus
 
--  Looking for a 6-month internship (game tools, C++ / Linux)
+-  Looking for a 6-month internship, available now (C++ / Linux, tools, DevOps, web)
 -  Building tools and ricing my Linux environment
 
 ## GitHub Stats
